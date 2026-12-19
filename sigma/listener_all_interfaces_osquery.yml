@@ -1,0 +1,18 @@
+title: Listener on All Interfaces on Non-Standard Port (osquery)
+id: 6f1c2a10-0003-4a11-9c01-aaaaaaaa0003
+status: experimental
+description: New process listening on 0.0.0.0 or on a port outside the baseline.
+logsource:
+    product: windows
+    service: osquery
+detection:
+    selection:
+        name|endswith: 'listening_all_interfaces'
+        action: 'added'
+    condition: selection
+falsepositives:
+    - Dev servers, new legitimate services
+level: high
+tags:
+    - attack.command_and_control
+    - attack.t1571

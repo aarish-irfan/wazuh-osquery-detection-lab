@@ -1,0 +1,22 @@
+title: New Startup Item or Scheduled Task (osquery)
+id: 6f1c2a10-0002-4a11-9c01-aaaaaaaa0002
+status: experimental
+description: A new Run key, Startup folder entry or scheduled task appears between osquery runs.
+logsource:
+    product: windows
+    service: osquery
+detection:
+    selection_startup:
+        name|endswith: 'startup_items'
+        action: 'added'
+    selection_task:
+        name|endswith: 'scheduled_tasks'
+        action: 'added'
+    condition: selection_startup or selection_task
+falsepositives:
+    - Software installs and updates
+level: high
+tags:
+    - attack.persistence
+    - attack.t1547.001
+    - attack.t1053.005

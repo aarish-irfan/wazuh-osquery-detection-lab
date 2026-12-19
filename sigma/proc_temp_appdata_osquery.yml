@@ -1,0 +1,21 @@
+title: Process Executing From Temp or AppData (osquery)
+id: 6f1c2a10-0001-4a11-9c01-aaaaaaaa0001
+status: experimental
+description: 'Process whose image path is under Temp, AppData or Users\Public.'
+logsource:
+    product: windows
+    service: osquery
+    category: process_creation
+detection:
+    selection:
+        name|endswith: 'temp_appdata_processes'
+        action: 'added'
+    filter_known:
+        columns.path|contains: '\Microsoft\Teams\'  # example baseline exclusion, tune as needed
+    condition: selection and not filter_known
+falsepositives:
+    - Installers, Teams/Chrome updaters running from AppData
+level: high
+tags:
+    - attack.execution
+    - attack.t1059

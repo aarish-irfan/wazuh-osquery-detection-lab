@@ -1,0 +1,18 @@
+title: svchost.exe Outside System32 (osquery)
+id: 6f1c2a10-0004-4a11-9c01-aaaaaaaa0004
+status: stable
+description: 'Real svchost.exe only lives in C:\Windows\System32.'
+logsource:
+    product: windows
+    service: osquery
+detection:
+    selection:
+        name|endswith: 'svchost_wrong_path'
+        action: 'added'
+    condition: selection
+falsepositives:
+    - Very rare
+level: critical
+tags:
+    - attack.defense_evasion
+    - attack.t1036.005

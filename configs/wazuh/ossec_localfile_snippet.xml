@@ -1,0 +1,5 @@
+<!-- Add inside <ossec_config> in C:\Program Files (x86)\ossec-agent\ossec.conf, then restart the Wazuh agent -->
+<localfile>
+  <location>C:\Program Files\osquery\log\osqueryd.results.log</location>
+  <log_format>json</log_format>
+</localfile>
