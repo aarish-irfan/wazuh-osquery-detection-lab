@@ -203,25 +203,22 @@ Run from **PowerShell (Administrator)** inside the lab VM:
 ## 📸 Screenshots & Evidence
 
 * **Figure 1 — Wazuh Dashboard Overview (`https://192.168.56.103`)**  
-  ![Wazuh Dashboard Overview](docs/screenshots/01-wazuh-dashboard-overview.png)
+  ![Wazuh Dashboard Overview](docs/screenshots/01-wazuh-overview.PNG)
 
 * **Figure 2 — VirtualBox Clean Snapshot (`clean-before-osquery`)**  
-  ![VirtualBox Snapshot](docs/screenshots/02-virtualbox-snapshot.png)
+  ![VirtualBox Snapshot](docs/screenshots/02-vm-snapshot.PNG)
 
 * **Figure 3 — Agent Log Connected (`[192.168.56.103]:1514/tcp`)**  
-  ![Agent Log Connected](docs/screenshots/03-agent-log-connected.png)
+  ![Agent Log Connected](docs/screenshots/03-wazuh-manger-status-api.PNG)
 
 * **Figure 4 — Endpoints Summary (`AD-DC` Active, Windows Server 2022, v4.14.8)**  
-  ![Endpoints Summary Active](docs/screenshots/04-endpoints-summary-active.png)
+  ![Endpoints Summary Active](docs/screenshots/05-endpoints-summary-active.PNG)
 
 * **Figure 5 — `osquery.conf` & `detection_pack.conf` Deployed and JSON Validated**  
-  ![osquery Config Validated](docs/screenshots/05-osquery-config-validated.png)
+  ![osquery Config Validated](docs/screenshots/06-osquery-config-validated.PNG)
 
 * **Figure 6 — `osqueryd.results.log` Emitting `pack_detection_pack_scheduled_tasks` Events**  
-  ![osqueryd Results Log](docs/screenshots/06-osqueryd-results-log.png)
-
-* **Figure 7 — Wazuh Manager Active & `wazuh-apid` Listening on Port `55000`**  
-  ![Wazuh Manager API Status](docs/screenshots/07-wazuh-manager-api-status.png)
+  ![osqueryd Results Log](docs/screenshots/07-osquerd-results-log.PNG)
 
 ---
 
@@ -250,9 +247,9 @@ Run from **PowerShell (Administrator)** inside the lab VM:
 
 ## 📚 Documentation
 
-* [Lab Report (Markdown)](docs/LAB_REPORT.md)
-* [Repository Setup Guide](docs/REPO_SETUP.md)
-* [Full Lab Report (PDF)](docs/osqueryd-detection-pipeline-report.pdf)
+* [Lab Report (Markdown)](docs/lab_report.md)
+* [Repository Setup Guide](docs/repo_setup.md)
+* [Full Lab Report (PDF)](docs/osqueryd%20detection%20pipeline%20with%20wazuh%20SIEM.pdf)
 
 ---
 
